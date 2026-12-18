@@ -2,7 +2,6 @@ services:
   - type: web
     name: atmograph-api
     runtime: docker
-    plan: free
     dockerfilePath: ./Dockerfile.backend
     dockerContext: .
     healthCheckPath: /health
