@@ -1,0 +1,14 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+**/node_modules
+**/dist
+.pytest_cache
+AtmoGraph-submit.zip
+AtmoGraph-render-ready.zip
+frontend/package.json.backup
+data/raw
+data/processed/gnn_dataset.npz
+data/processed/nlp_results.json
+backend/models/*.pt
