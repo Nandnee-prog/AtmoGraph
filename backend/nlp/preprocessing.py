@@ -19,3 +19,4 @@ def remove_duplicates(news_list):
             unique_news.append(news)
 
     return unique_news
+

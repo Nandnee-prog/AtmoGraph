@@ -13,3 +13,5 @@ for news in test_cases:
     result = process_news(news)
     print(result)
     print("-" * 50)
+
+    
